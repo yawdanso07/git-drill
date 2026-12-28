@@ -1,1 +1,2 @@
 Welcome to my git drill lab session.
+This is a practice session.
