@@ -1,3 +1,4 @@
 Welcome to my git drill lab session.
 This is a practice session.
 It is purely hands-on.
+Test bad line
